@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/furniture_db
+    username: postgres
+    password: test
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: 608348902083-pr12u373p1ppqg5uk02785t5hbk7gb6l.apps.googleusercontent.com
+            client-secret: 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
+            scope:
+              - email
+              - profile
+
+server:
+  port: 8080
